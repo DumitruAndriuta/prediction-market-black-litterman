@@ -8,6 +8,8 @@ an LLM to semantically map events to affected assets.
 This is a research prototype, not a production trading system. See
 [Status](#status) below for exactly what's implemented, tested, and stubbed.
 
+📄 Full writeup: [docs/prediction-market-bl.pdf](docs/prediction-market-bl.pdf)
+
 ## Motivation
 
 Standard Black-Litterman requires two hard-to-source inputs: a view on
